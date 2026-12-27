@@ -21,3 +21,8 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Local word list backups and test data
+*.bak
+/src/old_dictionary.json
+/src/targets_test.json
